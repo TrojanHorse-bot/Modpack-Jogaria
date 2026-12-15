@@ -19,7 +19,7 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/create-o-plenty (fix do mod acima) ⭐
 
 ## Estruturas
-- https://www.curseforge.com/minecraft/mc-mods/yggdrasils (dungeons gigantes)
+- https://www.curseforge.com/minecraft/mc-mods/yggdrasils (dungeons gigantes) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/giant-natural-additions (árvores gigantes)
 
 ## Mobs

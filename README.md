@@ -2,7 +2,7 @@
 ok lista de mods (v. 1.21.1 - neoforge)
 
 ## Create
-- https://www.curseforge.com/minecraft/modpacks/all-of-create-aeronautics (modpack das coisas de fazer avião)
+- https://www.curseforge.com/minecraft/modpacks/all-of-create-aeronautics (modpack das coisas de fazer avião) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/aeronautics-camera-sync (faz a câmera mover com a inclinação)
 - https://www.curseforge.com/minecraft/mc-mods/aeronautics-calibrated (opções avançadas de simulação de física)
 - https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-automated-logistics (rotas autônomas)
@@ -15,18 +15,8 @@ ok lista de mods (v. 1.21.1 - neoforge)
 
 
 ## Terraformação
-
--# provavelmente todos esses sao extremamente incompatíveis entre si, escolham UM
-
-- https://www.curseforge.com/minecraft/mc-mods/terralith (geração de overworld "normal" mas mais impressionante que o vanilla)
-- https://www.curseforge.com/minecraft/modpacks/exosphere-2-create-aeronautics (ilhas voadoras em vários Y)
-
-## Biomas
-
--# Prefiro o OTBWG ao BOP e so escolhi o BOP porque o Terralith na 1.21.1 é incompatível com o OTBWG
-
--# https://www.curseforge.com/minecraft/mc-mods/oh-the-biomes-weve-gone (OTBWG - biomas novos)
-- https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty (BOP - biomas novos)
+- https://www.curseforge.com/minecraft/mc-mods/terralith (geração de overworld "normal" mas mais impressionante que o vanilla) ⭐
+- https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty (BOP - biomas novos) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/create-o-plenty (fix do mod acima)
 - o AoC já vem com Terrablender então podem ser adicionados mais biomas
 

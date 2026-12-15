@@ -38,7 +38,7 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/exposure-aperture (opções avançadas para a câmera)
 
 ## Simulação
-- https://www.curseforge.com/minecraft/mc-mods/living-wind (física de vento)
+- https://www.curseforge.com/minecraft/mc-mods/living-wind (física de vento) ⭐
 
 ## Decorações
 - https://www.curseforge.com/minecraft/mc-mods/perfect-plushies (pelúcias decorativas de animais)

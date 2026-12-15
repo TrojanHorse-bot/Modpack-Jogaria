@@ -26,6 +26,7 @@ ok lista de mods (v. 1.21.1 - neoforge)
 
 ## Mobs
 - https://www.curseforge.com/minecraft/mc-mods/naturalist (animais selvagens, foco em uma abordagem mais realista) ⭐
+- https://www.curseforge.com/minecraft/mc-mods/naturalist-delight (compat do mod acima com outro) ⭐ 
 - https://www.curseforge.com/minecraft/mc-mods/critters-and-companions (pets) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/bird-watching (pássaro, adiciona uma câmera que faz quadros no jogo)
 - https://www.curseforge.com/minecraft/mc-mods/fowlplay (pássaros que spawnam em bando)

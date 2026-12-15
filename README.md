@@ -53,7 +53,6 @@ ok lista de mods (v. 1.21.1 - neoforge)
 
 ## Util
 - https://www.curseforge.com/minecraft/mc-mods/natures-compass (bússola que acha bioma)
-- https://www.curseforge.com/minecraft/mc-mods/xaeros-world-map (mapa-múndi)
 - https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-mob-spawn-control (controle de quais mobs spawnam na sua base)
 
 ## Opcional (client-side, só estético)

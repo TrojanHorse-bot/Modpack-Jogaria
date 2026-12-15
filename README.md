@@ -52,7 +52,7 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/simple-clouds (nuvens 3D que reagem ao clima e são visiveis à distância)
 
 ## Util
-- https://www.curseforge.com/minecraft/mc-mods/natures-compass (bússola que acha bioma)
+- https://www.curseforge.com/minecraft/mc-mods/natures-compass (bússola que acha bioma) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/ftb-chunks-mob-spawn-control (controle de quais mobs spawnam na sua base)
 
 ## Opcional (client-side, só estético)

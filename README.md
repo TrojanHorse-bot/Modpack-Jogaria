@@ -25,8 +25,8 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/giant-natural-additions (árvores gigantes)
 
 ## Mobs
-- https://www.curseforge.com/minecraft/mc-mods/naturalist (animais selvagens, foco em uma abordagem mais realista)
-- https://www.curseforge.com/minecraft/mc-mods/critters-and-companions (pets)
+- https://www.curseforge.com/minecraft/mc-mods/naturalist (animais selvagens, foco em uma abordagem mais realista) ⭐
+- https://www.curseforge.com/minecraft/mc-mods/critters-and-companions (pets) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/bird-watching (pássaro, adiciona uma câmera que faz quadros no jogo)
 - https://www.curseforge.com/minecraft/mc-mods/fowlplay (pássaros que spawnam em bando)
 - https://www.curseforge.com/minecraft/mc-mods/hybrid-birds (aves, pássaros mas menos foco em passarinhos que o resto)

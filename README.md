@@ -14,7 +14,7 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/create-lift-n-load (veículos que andam na água e em paredes)
 
 ## Terraformação
-- https://www.curseforge.com/minecraft/mc-mods/terralith (geração de overworld "normal" mas mais impressionante que o vanilla) ⭐
+- https://www.curseforge.com/minecraft/mc-mods/terralith (geração de overworld "normal") ⭐
 - https://www.curseforge.com/minecraft/mc-mods/biomes-o-plenty (BOP - biomas novos) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/create-o-plenty (fix do mod acima) ⭐
 

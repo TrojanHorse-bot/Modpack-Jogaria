@@ -20,7 +20,7 @@ ok lista de mods (v. 1.21.1 - neoforge)
 
 ## Estruturas
 - https://www.curseforge.com/minecraft/mc-mods/yggdrasils (dungeons gigantes) ⭐
-- https://www.curseforge.com/minecraft/mc-mods/giant-natural-additions (árvores gigantes)
+- https://www.curseforge.com/minecraft/mc-mods/giant-natural-additions (árvores gigantes) ⭐
 
 ## Mobs
 - https://www.curseforge.com/minecraft/mc-mods/naturalist (animais selvagens, foco em uma abordagem mais realista) ⭐

@@ -3,7 +3,6 @@ ok lista de mods (v. 1.21.1 - neoforge)
 
 ## Create
 - https://www.curseforge.com/minecraft/modpacks/all-of-create-aeronautics (modpack das coisas de fazer avião) ⭐
-- https://www.curseforge.com/minecraft/mc-mods/aeronautics-camera-sync (faz a câmera mover com a inclinação)
 - https://www.curseforge.com/minecraft/mc-mods/aeronautics-calibrated (opções avançadas de simulação de física)
 - https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-automated-logistics (rotas autônomas)
 - https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-copycat-wing (glamour pra blocos do avião)
@@ -59,6 +58,7 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/search?class=shaders&page=1&pageSize=20&sortBy=total+downloads&version=1.21.1 (shader, deixa o jogo mais bonito: seu favorito dessa lista)
 - https://www.curseforge.com/minecraft/mc-mods/fog (neblina)
 - https://www.curseforge.com/minecraft/mc-mods/aeronautics-wind-sound (som de vento quando você está indo rápido)
+- - https://www.curseforge.com/minecraft/mc-mods/aeronautics-camera-sync (faz a câmera mover com a inclinação) ⭐
 
   ***
   Configs:

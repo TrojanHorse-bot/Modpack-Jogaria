@@ -32,7 +32,7 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/hybrid-birds (aves, pássaros mas menos foco em passarinhos que o resto)
 
 ## Exposure
-- https://www.curseforge.com/minecraft/mc-mods/exposure (adiciona uma câmera ao jogo que imprime quadros)
+- https://www.curseforge.com/minecraft/mc-mods/exposure (adiciona uma câmera ao jogo que imprime quadros) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/exposure-polaroid (addon para uma polaroid, mais fácil de usar)
 - https://www.curseforge.com/minecraft/mc-mods/exposure-catalog (addon de álbum para gerenciar as fotos)
 - https://www.curseforge.com/minecraft/mc-mods/exposure-expanded (addon de mais opções para a câmera)

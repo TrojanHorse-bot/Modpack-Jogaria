@@ -1,16 +1,18 @@
 # Modpack-Jogaria
 ok lista de mods (v. 1.21.1 - neoforge)
+
 ⭐ = ja testei e roda bem
+🟡 = não testei direito mas roda
 
 ## Create
 - https://www.curseforge.com/minecraft/modpacks/all-of-create-aeronautics (modpack das coisas de fazer avião) ⭐
-- https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-automated-logistics (rotas autônomas)
-- https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-copycat-wing (glamour pra blocos do avião)
-- https://www.curseforge.com/minecraft/mc-mods/create-towed (faz veículos poderem carregar entidades no guincho)
-- https://www.curseforge.com/minecraft/mc-mods/create-radars (coloca radares no jogo, podem ser usados para defesa)
-- https://www.curseforge.com/minecraft/mc-mods/create-tracks (coloca esteiras para os veículos do jogo)
-- https://www.curseforge.com/minecraft/mc-mods/create-linear-bearing (objetos com aceleração linear customizável)
-- https://www.curseforge.com/minecraft/mc-mods/create-lift-n-load (veículos que andam na água e em paredes)
+- https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-automated-logistics (rotas autônomas) 🟡
+- https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-copycat-wing (glamour pra blocos do avião) 🟡
+- https://www.curseforge.com/minecraft/mc-mods/create-towed (faz veículos poderem carregar entidades no guincho) 🟡
+- https://www.curseforge.com/minecraft/mc-mods/create-radars (coloca radares no jogo, podem ser usados para defesa) 🟡
+- https://www.curseforge.com/minecraft/mc-mods/create-tracks (coloca esteiras para os veículos do jogo) 🟡
+- https://www.curseforge.com/minecraft/mc-mods/create-linear-bearing (objetos com aceleração linear customizável) 🟡
+- https://www.curseforge.com/minecraft/mc-mods/create-lift-n-load (veículos que andam na água e em paredes) 🟡
 
 ## Terraformação
 - https://www.curseforge.com/minecraft/mc-mods/terralith (geração de overworld "normal") ⭐

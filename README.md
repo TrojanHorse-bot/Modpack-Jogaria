@@ -46,9 +46,7 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/perfect-birbs (pelúcias decorativas de pássaros) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/vista (TV) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/iris-bonk (fix do mod acima) ⭐
-
-## Estético
-- https://www.curseforge.com/minecraft/mc-mods/simple-clouds (nuvens 3D que reagem ao clima e são visiveis à distância)
+- - https://www.curseforge.com/minecraft/mc-mods/macaws-holidays (decorações de natal) ⭐
 
 ## Util
 - https://www.curseforge.com/minecraft/mc-mods/natures-compass (bússola que acha bioma) ⭐

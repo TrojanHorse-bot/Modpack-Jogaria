@@ -42,8 +42,8 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/living-wind (física de vento) ⭐
 
 ## Decorações
-- https://www.curseforge.com/minecraft/mc-mods/perfect-plushies (pelúcias decorativas de animais)
-- https://www.curseforge.com/minecraft/mc-mods/perfect-birbs (pelúcias decorativas de pássaros)
+- https://www.curseforge.com/minecraft/mc-mods/perfect-plushies (pelúcias decorativas de animais) ⭐
+- https://www.curseforge.com/minecraft/mc-mods/perfect-birbs (pelúcias decorativas de pássaros) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/vista (TV)
 - https://www.curseforge.com/minecraft/mc-mods/vista-aeronautics-fix (fix da TV para objetos indo rápido demais)
 

@@ -48,7 +48,6 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/iris-bonk (fix do mod acima) ⭐
 
 ## Estético
-- https://www.curseforge.com/minecraft/mc-mods/distant-horizons (faz a skybox simular blocos no horizonte)
 - https://www.curseforge.com/minecraft/mc-mods/simple-clouds (nuvens 3D que reagem ao clima e são visiveis à distância)
 
 ## Util
@@ -61,3 +60,4 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/aeronautics-wind-sound (som de vento quando você está indo rápido)
 - https://www.curseforge.com/minecraft/mc-mods/aeronautics-camera-sync (faz a câmera mover com a inclinação) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/particle-rain (física de partículas)
+- https://www.curseforge.com/minecraft/mc-mods/distant-horizons (faz a skybox simular blocos no horizonte) ⭐ <- EXTREMAMENTE pesado, faz minha frame rate ir pela metade, mas é lindo.

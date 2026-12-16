@@ -4,7 +4,6 @@ ok lista de mods (v. 1.21.1 - neoforge)
 
 ## Create
 - https://www.curseforge.com/minecraft/modpacks/all-of-create-aeronautics (modpack das coisas de fazer avião) ⭐
-- https://www.curseforge.com/minecraft/mc-mods/aeronautics-calibrated (opções avançadas de simulação de física)
 - https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-automated-logistics (rotas autônomas)
 - https://www.curseforge.com/minecraft/mc-mods/create-aeronautics-copycat-wing (glamour pra blocos do avião)
 - https://www.curseforge.com/minecraft/mc-mods/create-towed (faz veículos poderem carregar entidades no guincho)

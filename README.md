@@ -49,7 +49,6 @@ ok lista de mods (v. 1.21.1 - neoforge)
 
 ## Estético
 - https://www.curseforge.com/minecraft/mc-mods/distant-horizons (faz a skybox simular blocos no horizonte)
-- https://www.curseforge.com/minecraft/mc-mods/turbo-for-distant-horizons (melhora o mod acima)
 - https://www.curseforge.com/minecraft/mc-mods/simple-clouds (nuvens 3D que reagem ao clima e são visiveis à distância)
 
 ## Util

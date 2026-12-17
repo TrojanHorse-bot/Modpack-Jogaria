@@ -53,8 +53,8 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/wardflame (tocha que impede mobs de spawnarem em um raio de 64 blocos) ⭐
 
 ## Opcional (client-side, só estético)
-- https://www.curseforge.com/minecraft/search?class=shaders&page=1&pageSize=20&sortBy=total+downloads&version=1.21.1 (shader, deixa o jogo mais bonito: seu favorito dessa lista) ⭐
-- https://www.curseforge.com/minecraft/mc-mods/fog (neblina) ⭐
-- https://www.curseforge.com/minecraft/mc-mods/aeronautics-camera-sync (faz a câmera mover com a inclinação) ⭐
-- https://www.curseforge.com/minecraft/mc-mods/particle-rain (física de partículas) ⭐
-- https://www.curseforge.com/minecraft/mc-mods/distant-horizons (faz a skybox simular blocos no horizonte) ⭐ <- EXTREMAMENTE pesado, faz minha frame rate ir pela metade, mas é lindo.
+- https://www.curseforge.com/minecraft/search?class=shaders&page=1&pageSize=20&sortBy=total+downloads&version=1.21.1 (shader, deixa o jogo mais bonito: seu favorito dessa lista) ⭐ = ~-50 FPS, depende do shader (altamente recomendado)
+- https://www.curseforge.com/minecraft/mc-mods/particle-rain (física de partículas) ⭐ = ~-30 FPS (recomendado)
+- https://www.curseforge.com/minecraft/mc-mods/fog (neblina) ⭐ = irrelevante quanto a FPS
+- https://www.curseforge.com/minecraft/mc-mods/aeronautics-camera-sync (faz a câmera mover com a inclinação) ⭐ = irrelevante quanto a FPS
+- https://www.curseforge.com/minecraft/mc-mods/distant-horizons (faz a skybox simular blocos no horizonte) ⭐ = ~-70 FPS quando extremamente bem otimizado, só recomendo para PCs high-end

@@ -11,6 +11,7 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/create-towed (faz veículos poderem carregar entidades no guincho) 🟡
 - https://www.curseforge.com/minecraft/mc-mods/create-radars (coloca radares no jogo, podem ser usados para defesa) 🟡
 - https://www.curseforge.com/minecraft/mc-mods/create-linear-bearing (objetos com aceleração linear customizável) 🟡
+  - https://modrinth.com/mod/linear-bearing (fix do mod acima para não crashar servidores) 🟡
 - https://www.curseforge.com/minecraft/mc-mods/create-lift-n-load (veículos que andam na água e em paredes) 🟡
 
 ## Terraformação

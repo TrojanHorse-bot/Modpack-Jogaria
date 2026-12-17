@@ -40,6 +40,7 @@ ok lista de mods (v. 1.21.1 - neoforge)
 
 ## Simulação
 - https://www.curseforge.com/minecraft/mc-mods/living-wind (física de vento) ⭐
+- - https://www.curseforge.com/minecraft/mc-mods/particle-rain (física de partículas) ⭐ = ~-30 FPS (recomendado, estético)
 
 ## Decorações
 - https://www.curseforge.com/minecraft/mc-mods/perfect-plushies (pelúcias decorativas de animais) ⭐
@@ -54,7 +55,6 @@ ok lista de mods (v. 1.21.1 - neoforge)
 
 ## Opcional (client-side, só estético)
 - https://www.curseforge.com/minecraft/search?class=shaders&page=1&pageSize=20&sortBy=total+downloads&version=1.21.1 (shader, deixa o jogo mais bonito: seu favorito dessa lista) ⭐ = ~-50 FPS, depende do shader (altamente recomendado)
-- https://www.curseforge.com/minecraft/mc-mods/particle-rain (física de partículas) ⭐ = ~-30 FPS (recomendado)
 - https://www.curseforge.com/minecraft/mc-mods/fog (neblina) ⭐ = irrelevante quanto a FPS
 - https://www.curseforge.com/minecraft/mc-mods/aeronautics-camera-sync (faz a câmera mover com a inclinação) ⭐ = irrelevante quanto a FPS
 - https://www.curseforge.com/minecraft/mc-mods/distant-horizons (faz a skybox simular blocos no horizonte) ⭐ = ~-70 FPS quando extremamente bem otimizado, só recomendo para PCs high-end

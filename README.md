@@ -59,6 +59,8 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/sophisticated-storage-create-integration (fix do mod acima) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks (inventário portátil) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/sophisticated-backpacks-create-integration (fix do mod acima) ⭐
+- https://www.curseforge.com/minecraft/mc-mods/refined-storage (inventário melhor) ⭐
+- https://www.curseforge.com/minecraft/mc-mods/refined-storage-jei-integration (fix do mod acima) ⭐
 
 ## Opcional (client-side, só estético)
 - https://www.curseforge.com/minecraft/search?class=shaders&page=1&pageSize=20&sortBy=total+downloads&version=1.21.1 (shader, deixa o jogo mais bonito: seu favorito dessa lista) ⭐ = ~-50 FPS, depende do shader (altamente recomendado)

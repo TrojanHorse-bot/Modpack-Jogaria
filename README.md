@@ -46,7 +46,7 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/perfect-birbs (pelúcias decorativas de pássaros) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/vista (TV) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/iris-bonk (fix do mod acima) ⭐
-- - https://www.curseforge.com/minecraft/mc-mods/macaws-holidays (decorações de natal) ⭐
+- https://www.curseforge.com/minecraft/mc-mods/macaws-holidays (decorações de natal) ⭐
 
 ## Util
 - https://www.curseforge.com/minecraft/mc-mods/natures-compass (bússola que acha bioma) ⭐
@@ -56,5 +56,6 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/search?class=shaders&page=1&pageSize=20&sortBy=total+downloads&version=1.21.1 (shader, deixa o jogo mais bonito: seu favorito dessa lista) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/fog (neblina) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/aeronautics-camera-sync (faz a câmera mover com a inclinação) ⭐
-- https://www.curseforge.com/minecraft/mc-mods/particle-rain (física de partículas)
+- https://www.curseforge.com/minecraft/mc-mods/particle-rain (física de partículas) ⭐
+- https://www.curseforge.com/minecraft/mc-mods/particle-rain-x-aeronautics-compat (fix do mod acima) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/distant-horizons (faz a skybox simular blocos no horizonte) ⭐ <- EXTREMAMENTE pesado, faz minha frame rate ir pela metade, mas é lindo.

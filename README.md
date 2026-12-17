@@ -40,7 +40,8 @@ ok lista de mods (v. 1.21.1 - neoforge)
 
 ## Simulação
 - https://www.curseforge.com/minecraft/mc-mods/living-wind (física de vento) ⭐
-- - https://www.curseforge.com/minecraft/mc-mods/particle-rain (física de partículas) ⭐ = ~-30 FPS (recomendado, estético)
+  - https://www.curseforge.com/minecraft/mc-mods/particle-rain (física de partículas) ⭐ = ~-30 FPS (recomendado, estético)
+  - https://www.curseforge.com/minecraft/mc-mods/swinging-lanterns (faz lanternas balançarem ao vento) ⭐
 
 ## Decorações
 - https://www.curseforge.com/minecraft/mc-mods/perfect-plushies (pelúcias decorativas de animais) ⭐

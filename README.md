@@ -2,7 +2,7 @@
 ok lista de mods (v. 1.21.1 - neoforge)
 
 ⭐ = ja testei e roda bem
-🟡 = não testei mas roda
+🟡 = não testei e nem vou
 
 ## Create
 - https://www.curseforge.com/minecraft/modpacks/all-of-create-aeronautics (modpack das coisas de fazer avião) ⭐

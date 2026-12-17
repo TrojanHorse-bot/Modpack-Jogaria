@@ -53,7 +53,7 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/natures-compass (bússola que acha bioma) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/wardflame (tocha que impede mobs de spawnarem em um raio de 64 blocos) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/gliders (glider genshin impact) ⭐
-- https://www.curseforge.com/minecraft/mc-mods/immersive-overlays (aumenta a utilidade de bússolas, compassos, coloca um item pra saber direção do vento, etc) ⭐
+- https://www.curseforge.com/minecraft/mc-mods/immersive-overlays (aumenta a utilidade de bússolas, compassos) ⭐
 
 ## Opcional (client-side, só estético)
 - https://www.curseforge.com/minecraft/search?class=shaders&page=1&pageSize=20&sortBy=total+downloads&version=1.21.1 (shader, deixa o jogo mais bonito: seu favorito dessa lista) ⭐ = ~-50 FPS, depende do shader (altamente recomendado)

@@ -57,5 +57,4 @@ ok lista de mods (v. 1.21.1 - neoforge)
 - https://www.curseforge.com/minecraft/mc-mods/fog (neblina) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/aeronautics-camera-sync (faz a câmera mover com a inclinação) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/particle-rain (física de partículas) ⭐
-- https://www.curseforge.com/minecraft/mc-mods/particle-rain-x-aeronautics-compat (fix do mod acima) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/distant-horizons (faz a skybox simular blocos no horizonte) ⭐ <- EXTREMAMENTE pesado, faz minha frame rate ir pela metade, mas é lindo.

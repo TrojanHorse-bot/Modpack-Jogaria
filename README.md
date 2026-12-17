@@ -55,7 +55,6 @@ ok lista de mods (v. 1.21.1 - neoforge)
 ## Opcional (client-side, só estético)
 - https://www.curseforge.com/minecraft/search?class=shaders&page=1&pageSize=20&sortBy=total+downloads&version=1.21.1 (shader, deixa o jogo mais bonito: seu favorito dessa lista) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/fog (neblina) ⭐
-- https://www.curseforge.com/minecraft/mc-mods/aeronautics-wind-sound (som de vento quando você está indo rápido)
 - https://www.curseforge.com/minecraft/mc-mods/aeronautics-camera-sync (faz a câmera mover com a inclinação) ⭐
 - https://www.curseforge.com/minecraft/mc-mods/particle-rain (física de partículas)
 - https://www.curseforge.com/minecraft/mc-mods/distant-horizons (faz a skybox simular blocos no horizonte) ⭐ <- EXTREMAMENTE pesado, faz minha frame rate ir pela metade, mas é lindo.
